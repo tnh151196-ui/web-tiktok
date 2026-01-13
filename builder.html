@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Builder</title>
+</head>
+<body>
+
+<h2>Admin Builder</h2>
+
+<p>Tên trang (URL):</p>
+<input id="slug" placeholder="vi-du-ga-sot-thai">
+
+<p>Link TikTok Shop:</p>
+<input id="tiktok" placeholder="https://vt.tiktok.com/...">
+
+<br><br>
+<button onclick="create()">Tạo link</button>
+
+<p id="result"></p>
+
+<script>
+function create() {
+  const slug = document.getElementById("slug").value;
+  document.getElementById("result").innerHTML =
+    "Link của bạn sẽ là: <b>/" + slug + "</b>";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Login</title>
+</head>
+<body>
+
+<h2>Nhập mã truy cập</h2>
+<input type="password" id="pass" placeholder="Nhập mã">
+<button onclick="login()">Vào trang</button>
+
+<script>
+function login() {
+  const pass = document.getElementById("pass").value;
+  if (pass === "123456") {
+    window.location.href = "builder.html";
+  } else {
+    alert("Sai mã!");
+  }
+}
+</script>
+
+</body>
+</html>
